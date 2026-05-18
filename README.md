@@ -1,4 +1,4 @@
-# Hi, I'm Hardik Tankaria, PhD
+# Hardik Tankaria, PhD
 
 **ML Research Engineer · Optimization · AI for Science · Bayesian Methods · End-to-End ML Systems**
 
