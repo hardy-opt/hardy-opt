@@ -1,15 +1,15 @@
 # Hardik Tankaria, PhD
 
-**ML Research Engineer · Optimization · AI for Science · Bayesian Methods · End-to-End ML Systems**
+**ML Research Engineer** (Optimization · AI for Science · Bayesian Methods · End-to-End ML Systems)
 
 Building production-grade ML systems backed by a PhD in optimization for ML. I design machine learning and optimization algorithms and enhance them from theory to deployed systems, spanning applications in healthcare imaging, scientific discovery, federated learning, and neural-guided search.
 
-📍 Kyoto → Tokyo, Japan &nbsp;|&nbsp; 📧 hardiktankaria1406@gmail.com &nbsp;|&nbsp; 🌐 [hardy-opt.github.io](https://hardy-opt.github.io) 
+📍 Japan &nbsp;|&nbsp; 📧 hardiktankaria1406@gmail.com &nbsp;|&nbsp; 🌐 [hardy-opt.github.io](https://hardy-opt.github.io) 
 
 ---
 
 ## About Me
-I'm an ML Research Engineer with a PhD in Optimization for ML from **Kyoto University** (JICA-sponsored), working at the intersection of **scalable optimization for ML and DL**, **Bayesian methods**, and **AI for Science**.
+I'm an ML Research Engineer at a Material Informatics company in Tokyo, with a PhD in Optimization for ML from **Kyoto University** (JICA-sponsored). My work lies at the intersection of **scalable optimization for ML and DL**, **Bayesian methods**, and **AI for Science**.
 
 Currently, I'm working on:
 - **Image-augmented Multi-Stage Bayesian Optimization (MSBO)** for self-driving laboratories
@@ -69,21 +69,6 @@ Scalable SVRG-RL-BFGS algorithm combining quasi-Newton and variance-reduction me
  
 ---
 
-## Selected Publications
-
-| Year | Paper | Venue |
-|------|-------|-------|
-| 2026 | **NysReg-Gradient**: Regularized Nystrom-Gradient for Large-Scale Unconstrained Optimization | IEEE IJCNN (WCCI) |
-| 2026 | **Nys-Fed**: Communication & Memory-Efficient Nystrom-Approximated Curvature for Federated Learning | IEEE IJCNN (WCCI) |
-| 2024 | **SVRG-BB**: Stochastic Variance Reduced Gradient using Barzilai-Borwein Techniques | JIMO, 20(2): 525–547 |
-| 2022 | **Regularized L-BFGS**: Limited-Memory BFGS for Large-Scale Unconstrained Optimization | Comp. Opt. & App., 82: 61–88 |
-
-Preprint: *Regularized Nystrom Method for Large-Scale Non-Convex Optimization* (under review)
-
-> Reviewer at: **ICML · IJCNN · ICASSP**
-
----
-
 ## Tech Stack
 
 **Core:**
@@ -114,6 +99,22 @@ Preprint: *Regularized Nystrom Method for Large-Scale Non-Convex Optimization* (
 -  **JICA PhD Scholarship** — full funding, Kyoto University (2017–2021)
 - **Co-PI**, Federated Learning project, IIT Mandi (2025) — mentored M.Tech researchers; led to an IEEE IJCNN 2026 publication
 - Presented at **ICIAM 2023** (Tokyo), **ICCOPT 2019** (Berlin), **OIST AI & Brain Science Symposium 2022** (Okinawa)
+- 
+---
+
+## Selected Publications
+
+| Year | Paper | Venue |
+|------|-------|-------|
+| 2026 | **NysReg-Gradient**: Regularized Nystrom-Gradient for Large-Scale Unconstrained Optimization | IEEE IJCNN (WCCI) |
+| 2026 | **Nys-Fed**: Communication & Memory-Efficient Nystrom-Approximated Curvature for Federated Learning | IEEE IJCNN (WCCI) |
+| 2024 | **SVRG-BB**: Stochastic Variance Reduced Gradient using Barzilai-Borwein Techniques | JIMO, 20(2): 525–547 |
+| 2022 | **Regularized L-BFGS**: Limited-Memory BFGS for Large-Scale Unconstrained Optimization | Comp. Opt. & App., 82: 61–88 |
+
+Preprint: *Regularized Nystrom Method for Large-Scale Non-Convex Optimization* (under review)
+
+> Reviewer at: **ICML · IJCNN · ICASSP**
+
 ---
 
 ## Let's Connect
